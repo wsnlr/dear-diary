@@ -46,7 +46,8 @@ function render() {
   grid.replaceChildren();
   days.forEach(day => {
     const n = Number(day.day);
-    const ok = n <= limit();
+    const state = String(day.door_state || "auto").toLowerCase();
+    const ok = state === "open" ? true : state === "closed" ? false : n <= limit();
     const was = opened().includes(n);
     const b = document.createElement("button");
     b.className = "door" + (was ? " opened" : "");
