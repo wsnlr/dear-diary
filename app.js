@@ -75,16 +75,21 @@ function show(day, n) {
   media.replaceChildren();
 
   if (day.media_url) {
+    const urls = String(day.media_url).split(/[\\n,]+/).map(url => url.trim()).filter(Boolean);
     if (day.media_type === "audio") {
-      const audio = document.createElement("audio");
-      audio.controls = true;
-      audio.src = day.media_url;
-      media.append(audio);
+      urls.slice(0, 1).forEach(url => {
+        const audio = document.createElement("audio");
+        audio.controls = true;
+        audio.src = url;
+        media.append(audio);
+      });
     } else {
-      const img = document.createElement("img");
-      img.src = day.media_url;
-      img.alt = "A memory";
-      media.append(img);
+      urls.forEach(url => {
+        const img = document.createElement("img");
+        img.src = url;
+        img.alt = "A memory";
+        media.append(img);
+      });
     }
   }
 
