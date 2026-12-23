@@ -1,3 +1,2 @@
-// Public browser configuration only. Never put a service_role key here.
-export const SUPABASE_URL = "YOUR_SUPABASE_PROJECT_URL";
-export const SUPABASE_ANON_KEY = "YOUR_SUPABASE_ANON_KEY";
+// Public read-only endpoint. Do not put passwords or private keys in this file.
+export const APPS_SCRIPT_URL = "https://script.google.com/macros/s/AKfycbwGBYUIceK0KjI9YFwBnOWIIby4vL9eJJjJzmaaJzrl3TvK5aTTl_s-sB5WeNz0bhCr/exec";
