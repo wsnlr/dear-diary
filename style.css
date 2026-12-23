@@ -8,4 +8,4 @@ header,main,footer{position:relative;z-index:1}
 @media(max-width:700px){body::before,body::after{opacity:.16;width:105px;top:22%}}
 
 /* User-provided lily photograph as a subtle page background */
-body{background-color:#171316;background-image:linear-gradient(180deg,rgba(23,19,22,.28),rgba(23,19,22,.76) 70%,#171316 100%),url("data:image/webp;base64,DATA_URI_BASE64");background-repeat:no-repeat;background-position:center 105px;background-size:min(100%,1100px) auto;background-attachment:fixed}
+body{background-color:#171316;background-image:linear-gradient(180deg,rgba(23,19,22,.20),rgba(23,19,22,.72) 72%,#171316 100%),url("https://drive.google.com/thumbnail?id=1VeKqFh9n7yP6zm6jdHUVtWOrio-Abo59&sz=w1600");background-repeat:no-repeat;background-position:center 105px;background-size:min(100%,1200px) auto;background-attachment:fixed}
