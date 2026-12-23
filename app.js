@@ -75,7 +75,7 @@ function show(day, n) {
   media.replaceChildren();
 
   if (day.media_url) {
-    const urls = String(day.media_url).split(/[\\n,]+/).map(url => url.trim()).filter(Boolean);
+    const urls = String(day.media_url).split(/[\n,]+/).map(url => url.trim()).filter(Boolean);
     if (day.media_type === "audio") {
       urls.slice(0, 1).forEach(url => {
         const audio = document.createElement("audio");
